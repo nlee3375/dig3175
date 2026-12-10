@@ -1,0 +1,87 @@
+<!DOCTYPE HTML>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Nadia Lee - DIG3715 Final</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<div class="container">
+
+    <!--Product Image (large color swatch)-->
+    <div class="column">
+        <div id="color-preview" role="img" aria-label="Sharp Green color swatch"></div>
+    </div>
+
+    <!--Product Selection-->
+    <div class="column">
+        <section class="product-options" aria-label="Product selection">
+            <h1>AE Long-Sleeve Shirt</h1>
+            <hr>
+            <p>Price $29.95</p>
+            <hr>
+
+            <fieldset>
+                <legend>Color: <span id="selected-color">Sharp Green</span></legend>
+                <div class="color-options">
+                    <button type="button"
+                        class="color-swatch green selected"
+                        aria-label="Sharp Green"
+                        aria-pressed="true"
+                        data-color="Sharp Green"></button>
+                    <button type="button"
+                        class="color-swatch pink"
+                        aria-label="Starlet Pink"
+                        aria-pressed="false"
+                        data-color="Starlet Pink"></button>
+                    <button type="button"
+                        class="color-swatch leopard"
+                        aria-label="Leopard Print"
+                        aria-pressed="false"
+                        data-color="Leopard Print"></button>
+                    <button type="button"
+                        class="color-swatch black"
+                        aria-label="True Black"
+                        aria-pressed="false"
+                        data-color="True Black"></button>
+                </div>
+            </fieldset>
+            <hr>
+
+            <div class="size-selection">
+                <label for="size">Select a size</label>
+                <select id="size" name="size">
+                    <option value="">Choose a size</option>
+                    <option value="XXS">Extra-Extra Small</option>
+                    <option value="XS">Extra Small</option>
+                    <option value="S">Small</option>
+                    <option value="M">Medium</option>
+                    <option value="L">Large</option>
+                    <option value="XL">Extra Large</option>
+                    <option value="XXL">Extra-Extra Large</option>
+                </select>
+            </div>
+
+            <div class="quantity-selection">
+                <label for="quantity">Quantity</label>
+                <div class="quantity-controls">
+                    <button type="button" id="decrease" aria-label="Decrease quantity">−</button>
+                    <output id="quantity" aria-live="polite">1</output>
+                    <button type="button" id="increase" aria-label="Increase quantity">+</button>
+                </div>
+            </div>
+
+            <button type="button" id="add-to-bag">Add to Bag</button>
+
+            <p id="cart-message" role="status" aria-live="polite"></p>
+        </section>
+    </div>
+</div>
+
+<footer>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
